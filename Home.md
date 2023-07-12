@@ -50,6 +50,6 @@ Assume you already have run steps 1-4. All commands are run in root directory Mi
 
 ![image](https://github.com/iQua/MimicNet/assets/67119805/ab24d856-e342-4369-99d7-1ac28603a9e8)
 
-Solution: download qt5 `sudo apt-get install qt5-default` and run `export `
+Solution: download qt5 `sudo apt-get install qt5-default` and run `export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/qt5`
 
-export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/qt5
+
