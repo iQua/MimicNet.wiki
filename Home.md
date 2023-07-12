@@ -31,23 +31,29 @@ https://github.com/eniac/MimicNet/issues/5
 Assume you already have run steps 1-4. All commands are run in root directory MimicNet unless stated otherwise.
 
 1. Generate ground truth data. in simulate/simulate_{variant} run `./run.sh RecordAll` with same config as mimicnet. This will generate data inside of result/sw...
+
+
 1. Run sudo prepare/parse_pdmps.sh {directory} {num_clusters} on each directory (ground truth and mimicnet). This will generate 'eval.raw' file inside 'eval2' folder
 
 `sudo prepare/parse_pdmps.sh simulate/simulate_tcp/sw... 2`
 
 `sudo prepare/parse_pdmps.sh simulate/simulate_mimic_tcp/sw... 2`
 
-3. Run evaluate/parse_rtt_tcp.py. This will generate rtt_c{num_clusters}.dat inside of results/sw...
+3. Generate mimic data. Similar to step 1 and 2 but for mimic. In simulate/simulate_mimic_{variant} run 
+
+`./run_4_mimicnet.sh tcp data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_tcp/in_model data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_tcp/out_model data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_tcp/intermimic.dat {num_clusters} -S {simulation_time}`
+
+4. Run evaluate/parse_rtt_tcp.py. This will generate rtt_c{num_clusters}.dat inside of results/sw...
 
 `python evaluate/parse_rtt_tcp.py simulate/simulate_mimic_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_mimic_tcp 2 1.0 > parse_rtt_tcp_mimic.out`
 
 `python evaluate/parse_rtt_tcp.py simulate/simulate_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_tcp 2 1.0 > parse_rtt_tcp.out`
 
-4. Edit MimicNet/evaluation/visual/RTT/plot_m_cdfs_manual.py
+5. Edit MimicNet/evaluation/visual/RTT/plot_m_cdfs_manual.py
 ![image](https://github.com/iQua/MimicNet/assets/67119805/cc732c4d-6a84-45d9-8c73-479b3369f434)
 
 
-5. Run plot_m_cdfs_manual.py inside of MimicNet/evaluation/visual/RTT/
+6. Run plot_m_cdfs_manual.py inside of MimicNet/evaluation/visual/RTT/
 
 `python plot_m_cdfs_manual.py ../../../simulate/simulate_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_tcp/rtt_c2.dat-../../../simulate/simulate_mimic_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_mimic_tcp/rtt_c2.dat Groundtruth-MimicNet blue-red rtt_plot > plot_m_cdfs_manual_rtt.out`
 ### errors
