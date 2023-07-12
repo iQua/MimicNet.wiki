@@ -43,7 +43,11 @@ Assume you already have run steps 1-4. All commands are run in root directory Mi
 
 `python evaluate/parse_rtt_tcp.py simulate/simulate_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_tcp 2 1.0 > parse_rtt_tcp.out`
 
-4. Run plot_m_cdfs_manual.py inside of MimicNet/evaluation/visual/RTT/
+4. Edit MimicNet/evaluation/visual/RTT/plot_m_cdfs_manual.py
+![image](https://github.com/iQua/MimicNet/assets/67119805/cc732c4d-6a84-45d9-8c73-479b3369f434)
+
+
+5. Run plot_m_cdfs_manual.py inside of MimicNet/evaluation/visual/RTT/
 
 `python plot_m_cdfs_manual.py ../../../simulate/simulate_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_tcp/rtt_c2.dat-../../../simulate/simulate_mimic_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_mimic_tcp/rtt_c2.dat Groundtruth-MimicNet blue-red rtt_plot > plot_m_cdfs_manual_rtt.out`
 ### errors
@@ -51,5 +55,7 @@ Assume you already have run steps 1-4. All commands are run in root directory Mi
 ![image](https://github.com/iQua/MimicNet/assets/67119805/ab24d856-e342-4369-99d7-1ac28603a9e8)
 
 Solution: download qt5 `sudo apt-get install qt5-default` and run `export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu/qt5`
+
+
 
 
