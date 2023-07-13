@@ -8,6 +8,15 @@ run_4_groundtruth_c16_S25.out took 12 minutes
 
 run_4_groundtruth_c16_S2.out took 69 minutes
 
+Wasserstein distance
+
+2 clusters:
+4 clusters:
+8 clusters:
+16 clusters:
+32 clusters:
+64 clusters
+
 ###Ground Truth (Simulation) data: mimic_elwin/MimicNet/data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_mimic_tcp. 
 
 mimic_elwin/simulate/simuate_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_tcp
