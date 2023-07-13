@@ -57,11 +57,11 @@ Assume you already have run steps 1-4. All commands are run in root directory Mi
 
 `python evaluate/parse_rtt_tcp.py simulate/simulate_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_tcp 2 1.0 > parse_rtt_tcp.out`
 
-5. Edit MimicNet/evaluate/visual/RTT/plot_m_cdfs_manual.py
+5. Edit MimicNet/evaluate/visualize/RTT/plot_m_cdfs_manual.py
 ![image](https://github.com/iQua/MimicNet/assets/67119805/cc732c4d-6a84-45d9-8c73-479b3369f434)
 
 
-6. Run plot_m_cdfs_manual.py inside of MimicNet/evaluate/visual/RTT/
+6. Run plot_m_cdfs_manual.py inside of MimicNet/evaluate/visualize/RTT/
 
 `python plot_m_cdfs_manual.py ../../../simulate/simulate_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_tcp/rtt_c2.dat-../../../simulate/simulate_mimic_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_mimic_tcp/rtt_c2.dat Groundtruth-MimicNet blue-red rtt_plot > plot_m_cdfs_manual_rtt.out`
 ### errors
