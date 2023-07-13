@@ -51,7 +51,7 @@ Assume you already have run steps 1-4. All commands are run in root directory Mi
 
 `./run_4_mimicnet.sh tcp data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_tcp/in_model data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_tcp/out_model data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_tcp/intermimic.dat {num_clusters} -S {simulation_time}`
 
-4. Run evaluate/parse_rtt_tcp.py. This will generate rtt_c{num_clusters}.dat inside of results/sw...
+4. Run evaluate/parse_rtt_tcp.py {directory} {num_clusters} {evaluatedprefix}. This will generate rtt_c{num_clusters}.dat inside of results/sw...
 
 `python evaluate/parse_rtt_tcp.py simulate/simulate_mimic_tcp/results/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S3.5_mimic_tcp 2 1.0 > parse_rtt_tcp_mimic.out`
 
