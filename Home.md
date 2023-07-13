@@ -12,6 +12,8 @@ run_4_groundtruth_c16_S2.out took 69 minutes
 
 ### Wasserstein distance
 
+https://github.com/iQua/MimicNet/tree/elwin/evaluate/visualize/RTT
+
 2 clusters: 0.0002881428415206099
 
 4 clusters:
