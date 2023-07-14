@@ -5,7 +5,7 @@ Welcome to the MimicNet wiki!
 ### Ground Truth
 
 
-run_4_groundtruth_c8_S3.out took 3 minutes
+run_4_groundtruth_c4_S3_p2.out took 3 minutes
 
 run_4_groundtruth_c8_S3.out took 6 minutes
 
