@@ -18,7 +18,7 @@ https://github.com/iQua/MimicNet/tree/elwin/evaluate/visualize/RTT
 
 2 clusters: 0.0002881428415206099
 
-4 clusters:
+4 clusters: 0.0006508629181918347
 
 8 clusters: 0.0013641471746969713
 
