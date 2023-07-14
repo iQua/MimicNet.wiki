@@ -2,7 +2,6 @@ Welcome to the MimicNet wiki!
 
 ### Inference time
 
-MimicNet/run_4_mimicnet_c64_S1.4.out took 10 minutes
 
 run_4_groundtruth_c8_S3.out took 3 minutes
 
@@ -16,13 +15,13 @@ run_4_groundtruth_c16_S2.out took 69 minutes
 
 run_4_mimicnet_c8_S3.out took 10 minutes
 
-run_4_groundtruth_c8_S3.out took 11 minutes
+run_4_mimicnet_c8_S3.out took 11 minutes
 
-run_4_groundtruth_c16_S25.out took 12 minutes
+run_4_mimicnet_c16_S25.out took 12 minutes
 
-run_4_groundtruth_c32_S2.out took 10 minutes
+run_4_mimicnet_c32_S2.out took 10 minutes
 
-run_4_groundtruth_c64_S14.out took 10 minutes
+run_4_mimicnet_c64_S14.out took 10 minutes
 
 ### Wasserstein distance
 
