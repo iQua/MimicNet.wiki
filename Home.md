@@ -1,7 +1,8 @@
 Welcome to the MimicNet wiki!
 
-### Inference time
+## Inference time
 
+### Ground Truth
 
 run_4_groundtruth_c8_S3.out took 3 minutes
 
@@ -11,9 +12,9 @@ run_4_groundtruth_c16_S25.out took 12 minutes
 
 run_4_groundtruth_c32_S2.out took 69 minutes
 
+### MimicNet
 
-
-run_4_mimicnet_c8_S3.out took 10 minutes
+run_4_mimicnet_c4_S3.out took 10 minutes
 
 run_4_mimicnet_c8_S3.out took 11 minutes
 
@@ -23,7 +24,7 @@ run_4_mimicnet_c32_S2.out took 10 minutes
 
 run_4_mimicnet_c64_S14.out took 10 minutes
 
-### Wasserstein distance
+## Wasserstein distance
 
 https://github.com/iQua/MimicNet/tree/elwin/evaluate/visualize/RTT
 
