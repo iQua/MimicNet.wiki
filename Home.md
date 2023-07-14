@@ -14,6 +14,8 @@ run_4_groundtruth_c16_S25.out took 12 minutes
 
 run_4_groundtruth_c32_S2.out took 69 minutes
 
+run_4_groundtruth_c64_S1.4.out took 15 hours 23 minutes
+
 ### MimicNet
 
 run_4_mimicnet_c2_S3.5.out (simulate_short.out) took 9 minutes
