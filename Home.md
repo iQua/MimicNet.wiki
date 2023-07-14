@@ -44,7 +44,7 @@ https://github.com/iQua/MimicNet/tree/elwin/evaluate/visualize/RTT
 
 32 clusters: 0.0009562553626952565
 
-64 clusters
+64 clusters: 0.0009700889499299378
 
 ### Ground Truth (Simulation) data: mimic_elwin/MimicNet/data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_mimic_tcp. 
 
