@@ -4,31 +4,31 @@ Welcome to the MimicNet wiki!
 
 ### Ground Truth
 
-run_4_groundtruth_c2_S3.5.out (simulate/simulate_tcp/run_RecordAll) took 2 minutes
+run_4_groundtruth_c2_S3.5.out (simulate/simulate_tcp/run_RecordAll) took 1 minute and 57 seconds.
 
-run_4_groundtruth_c4_S3_p2.out took 3 minutes
+run_4_groundtruth_c4_S3_p2.out took 2m 30s
 
-run_4_groundtruth_c8_S3.out took 6 minutes
+run_4_groundtruth_c8_S3.out took  5m 7s
 
-run_4_groundtruth_c16_S25.out took 12 minutes
+run_4_groundtruth_c16_S25.out took 12m 16s
 
-run_4_groundtruth_c32_S2.out took 69 minutes
+run_4_groundtruth_c32_S2.out took 1 hour, 11 minutes, and 20 seconds. 
 
-run_4_groundtruth_c64_S1.4.out took 15 hours 23 minutes
+run_4_groundtruth_c64_S1.4.out took 15 hours, 18 minutes, and 9 seconds
 
 ### MimicNet
 
-run_4_mimicnet_c2_S3.5.out (simulate_short.out) took 9 minutes
+run_4_mimicnet_c2_S3.5.out (simulate_short.out) took 8 minutes and 46 seconds.
 
-run_4_mimicnet_c4_S3.out took 10 minutes
+run_4_mimicnet_c4_S3.out took 10 minutes and 1 second. 
 
-run_4_mimicnet_c8_S3.out took 11 minutes
+run_4_mimicnet_c8_S3.out took 10 minutes and 29 seconds. 
 
-run_4_mimicnet_c16_S25.out took 12 minutes
+run_4_mimicnet_c16_S25.out took 10 minutes and 38 seconds.
 
-run_4_mimicnet_c32_S2.out took 10 minutes
+run_4_mimicnet_c32_S2.out took 10 minutes and 13 seconds.
 
-run_4_mimicnet_c64_S14.out took 10 minutes
+run_4_mimicnet_c64_S14.out took 10 minutes and 7 seconds.
 
 ## Wasserstein distance
 
