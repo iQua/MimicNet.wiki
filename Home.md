@@ -1,5 +1,11 @@
 Welcome to the MimicNet wiki!
 
+## Train time
+
+./run_3_train.sh tcp train/lstm/train_lstm_tcp.py data/sw2_sv4_l0.70_L100e6_s0_qDropTailQueue_vTCPNewReno_S20_tcp_2 > run_3_train_2.out
+
+9 hours, 50 minutes, and 48 seconds.
+
 ## Inference time
 
 ### Ground Truth
